@@ -18,3 +18,4 @@ Sujon's frozen fork of Coolify (from coollabsio/coolify). Upstream updates are N
 - 2026-12-07 — Fork created (code untouched) — Zara
 - 2026-12-07 — Coolify installed on ringreply-main; swap + firewall done; root account by Sujon — Zara + Sujon
 - 2026-12-07 — DNS A records panel/chat/warmbly.thealgorithmai.com -> 3.106.235.110 added by Sujon in Cloudflare, verified live by Zara (DoH) — Sujon + Zara
+- 2026-12-07 — Panel domain set by Sujon (Settings > URL = https://panel.thealgorithmai.com, HTTP->HTTPS redirect Enabled); Zara verified live: HTTPS 302 to login with a valid SSL certificate — Sujon + Zara
