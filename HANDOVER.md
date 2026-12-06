@@ -8,8 +8,8 @@ Sujon's frozen fork of Coolify (from coollabsio/coolify). Upstream updates are N
 
 ## Server (installed from the official script, 2026-12-07)
 - AWS Lightsail ringreply-main — Sydney, $7/mo, 1 GB RAM / 2 vCPU / 40 GB SSD, Ubuntu 24.04
-- IPv4 3.106.235.110, Running; swap 2 GB; firewall TCP 22/80/443/8000/6001 open
-- Coolify v4.7.10 live at http://3.106.235.110:8000 — root account created by Sujon; localhost = Ready
+- IPv4 16.178.107.93, Running; swap 2 GB; firewall TCP 22/80/443/8000/6001 open
+- Coolify v4.7.10 live at http://16.178.107.93:8000 — root account created by Sujon; localhost = Ready
 - AWS blocked the $12 (2 GB) plan for this account; support case 179658716900864 filed to unlock it
 - Planned panel domain: panel.thealgorithmai.com
 - Panel rule (Sujon): auto-update OFF, no update wording shown
@@ -17,5 +17,6 @@ Sujon's frozen fork of Coolify (from coollabsio/coolify). Upstream updates are N
 ## Log
 - 2026-12-07 — Fork created (code untouched) — Zara
 - 2026-12-07 — Coolify installed on ringreply-main; swap + firewall done; root account by Sujon — Zara + Sujon
-- 2026-12-07 — DNS A records panel/chat/warmbly.thealgorithmai.com -> 3.106.235.110 added by Sujon in Cloudflare, verified live by Zara (DoH) — Sujon + Zara
+- 2026-12-07 — DNS A records panel/chat/warmbly.thealgorithmai.com -> 16.178.107.93 added by Sujon in Cloudflare, verified live by Zara (DoH) — Sujon + Zara
 - 2026-12-07 — Panel domain set by Sujon (Settings > URL = https://panel.thealgorithmai.com, HTTP->HTTPS redirect Enabled); Zara verified live: HTTPS 302 to login with a valid SSL certificate — Sujon + Zara
+- 2026-12-07 — Static IP ringreply-main-ip attached by Zara: 16.178.107.93 (replaces dynamic 3.106.235.110); instance Running, status checks Passed. DNS records must be re-pointed to the new IP. — Zara
