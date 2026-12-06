@@ -24,3 +24,4 @@ Sujon's frozen fork of Coolify (from coollabsio/coolify). Upstream updates are N
 
 ## Planned (Sujon, 2026-12-07)
 - Update safety gate: no update may run without admin approval; even an accidental click must ask for email confirmation first. This needs a code change in this fork + self-built panel image — do it BEFORE the first client goes live. Until then: auto-update OFF, single admin account, email alerts ON.
+- 2026-12-07 — Panel sign-in via Secure Vault login OK (saved by Sujon). Settings > Updates: Automatic updates Enabled -> Disabled, verified saved after hard reload. No separate check-for-updates toggle exists (Check frequency cron + Check Now button left untouched). Dashboard: localhost Ready, no projects yet. — Zara
