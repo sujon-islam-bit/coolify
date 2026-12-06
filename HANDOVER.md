@@ -20,3 +20,4 @@ Sujon's frozen fork of Coolify (from coollabsio/coolify). Upstream updates are N
 - 2026-12-07 — DNS A records panel/chat/warmbly.thealgorithmai.com -> 16.178.107.93 added by Sujon in Cloudflare, verified live by Zara (DoH) — Sujon + Zara
 - 2026-12-07 — Panel domain set by Sujon (Settings > URL = https://panel.thealgorithmai.com, HTTP->HTTPS redirect Enabled); Zara verified live: HTTPS 302 to login with a valid SSL certificate — Sujon + Zara
 - 2026-12-07 — Static IP ringreply-main-ip attached by Zara: 16.178.107.93 (replaces dynamic 3.106.235.110); instance Running, status checks Passed. DNS records must be re-pointed to the new IP. — Zara
+- 2026-12-07 — DNS re-pointed to static IP 16.178.107.93 by Sujon; Zara verified: all 3 records resolve to the static IP, panel HTTPS live again (302 to login) — Sujon + Zara
