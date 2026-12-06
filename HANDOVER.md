@@ -1,0 +1,19 @@
+# HANDOVER — Coolify fork + agency server
+
+**RULE (Sujon, 2026-12-07):** Work done on THIS repo gets written in THIS file, the same day —
+what was done and the current state. No passwords or keys in this file, ever.
+
+## Role of this repo
+Sujon's frozen fork of Coolify (from coollabsio/coolify). Upstream updates are NEVER pulled (his order).
+
+## Server (installed from the official script, 2026-12-07)
+- AWS Lightsail ringreply-main — Sydney, $7/mo, 1 GB RAM / 2 vCPU / 40 GB SSD, Ubuntu 24.04
+- IPv4 3.106.235.110, Running; swap 2 GB; firewall TCP 22/80/443/8000/6001 open
+- Coolify v4.7.10 live at http://3.106.235.110:8000 — root account created by Sujon; localhost = Ready
+- AWS blocked the $12 (2 GB) plan for this account; support case 179658716900864 filed to unlock it
+- Planned panel domain: panel.thealgorithmai.com
+- Panel rule (Sujon): auto-update OFF, no update wording shown
+
+## Log
+- 2026-12-07 — Fork created (code untouched) — Zara
+- 2026-12-07 — Coolify installed on ringreply-main; swap + firewall done; root account by Sujon — Zara + Sujon
